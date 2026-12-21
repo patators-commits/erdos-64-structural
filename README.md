@@ -1,6 +1,12 @@
 # Structural Theorems on Erdős Problem #64 (Power-of-Two Cycles) in Lean 4
 
+[![Palomar PALOMAR-2026-12-21-000019](https://data.palomar-registry.org/badges/PALOMAR-2026-12-21-000019.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000019&version=1)
+[![ORCID 0009-0001-8385-9704](https://img.shields.io/badge/ORCID-0009--0001--8385--9704-a6ce39)](https://orcid.org/0009-0001-8385-9704)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 Machine-checked Lean 4 proofs (`leanprover/lean4:v4.37.0`, `Mathlib v4.37.0`, **0 `sorry`**, **0 `native_decide`**) establishing seven structural theorems on **[Erdős Problem #64](https://www.erdosproblems.com/64)** (the 1995 Erdős–Gyárfás conjecture), aligned directly with Google DeepMind's [`FormalConjectures/ErdosProblems/64.lean`](https://github.com/google-deepmind/formal-conjectures/blob/9c07ad104a66d835e6318480010d5c17f940adec/FormalConjectures/ErdosProblems/64.lean).
+
+Registered in the [Palomar Registry](https://palomar-registry.org/) as **[`PALOMAR-2026-12-21-000019` (`v1`)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000019&version=1)** (`trust: high`, pinned verified commit [`39496eadfada6c312bd3bee194bf90fa8820a912`](https://github.com/PalomarArchive/patators-commits--erdos-64-structural--3ad55a01facd/tree/39496eadfada6c312bd3bee194bf90fa8820a912)).
 
 - **Author & Responsible Maintainer:** Aleksei Voskresenskii (ORCID: `0009-0001-8385-9704`)
 - **License:** Apache-2.0 (`LICENSE`)
