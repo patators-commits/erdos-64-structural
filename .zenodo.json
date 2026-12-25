@@ -1,0 +1,44 @@
+{
+  "title": "Erdős Problem #64 (Power-of-Two Cycles): Bipartite Minimal-Counterexample Connectivity, L_2 Matching Injection, and Two-Attachment Gadget Equivalence",
+  "upload_type": "software",
+  "description": "<p>Machine-checked Lean 4 proofs (Mathlib v4.37.0, zero sorry, zero native_decide) establishing seven structural theorems on Erdős Problem #64 (the Erdős–Gyárfás power-of-two cycle conjecture, asking whether every finite simple graph of minimum degree at least 3 contains a simple cycle of length 2^k for some k &gt;= 2): (1) resolves in the affirmative the open conjecture of Ducoffe and Dumitru (arXiv:2609.28594, Section 6, September 2026) that every minimal finite bipartite counterexample to the Erdős–Gyárfás conjecture is 2-edge-connected (connected and bridgeless), requiring only order-minimality via a 1-clique-sum duplication argument that preserves 2-colorability and creates no new cycles; (2) proves the bipartite analog of Ducoffe and Dumitru&#x27;s Corollary 2.4 (whose edge-contraction proof does not preserve bipartiteness): every minimal-order finite bipartite counterexample of even order is 2-vertex-connected (biconnected); (3) proves the L_2-internal matching injection bound for lexicographically (|V|, |E|)-minimal counterexamples: on the set L_2 of degree-3 vertices having two neighbors of degree at least 4, the induced subgraph G[L_2] has maximum degree at most 1 and at most #{z | deg(z) = 4} edges; (4) proves via cyclic m-ring gadget closure in dyadic intervals (2^t, 2^(t+1)) that if the cubic Erdős–Gyárfás conjecture holds, then every finite cubic two-attachment gadget (H, p, q) without internal power-of-two cycles satisfies the strict path-length bound max S_H(p, q) &gt;= 2 * min S_H(p, q) + 1 (sharpening the conjecture of Garcia, arXiv:2609.04686, Section 6, September 2026); (5)–(6) establishes full logical equivalence between the unrestricted Erdős–Gyárfás conjecture (minDegree &gt;= 3) and both the non-strict (max S &gt;= 2 * min S) and strict (max S &gt;= 2 * min S + 1) generalized two-attachment gadget conjectures (with attachment degrees 2 and internal degrees &gt;= 3); and (7) proves unconditionally that every finite 2-vertex-connected two-attachment gadget with adjacent attachments (min S = 1) has a simple p-q path of length at least 3. The unrestricted Erdős–Gyárfás conjecture itself remains open.</p><p>Machine-verified in Lean 4 + Mathlib with zero <code>sorry</code>, connected to the Action Sufficiency formal research program (<a href=\"https://doi.org/10.5281/zenodo.25601139\">doi:10.5281/zenodo.25601139</a>; Concept DOI <a href=\"https://doi.org/10.5281/zenodo.25601138\">10.5281/zenodo.25601138</a>).</p>",
+  "creators": [
+    {
+      "name": "Voskresenskii, Aleksei",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0001-8385-9704"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "Action Sufficiency Theory",
+    "Erdos problems",
+    "Erdos-Gyarfas conjecture",
+    "power-of-two cycles",
+    "graph connectivity",
+    "math.CO",
+    "MSC 05C38",
+    "MSC 05C40",
+    "MSC 05C35"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25601139",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/patators-commits/erdos-64-structural",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000019&version=1",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ]
+}
